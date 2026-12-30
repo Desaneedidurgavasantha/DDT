@@ -5,7 +5,7 @@ for (const data of loginData) {
 
     test(`Login: ${data.testCase}`, async ({ page }) => {
 
-        // Launch OrangeHRM login page
+        // Launch OrangeHRM login 
         await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
 
         // Enter username and password
