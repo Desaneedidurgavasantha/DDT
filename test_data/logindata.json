@@ -1,0 +1,27 @@
+[
+    {
+        "testCase": "Valid Login Test",
+        "username": "Admin",
+        "password": "admin123",
+        "shouldLogin": true
+    },
+    {
+        "testCase": "Invalid Login Test - Wrong Password",
+        "username": "Admin",
+        "password": "wrongpassword",
+        "shouldLogin": false
+    },
+    {
+        "testCase": "Invalid Username",
+        "username": "NonExistentUser",
+        "password": "admin123",
+        "shouldLogin": false
+    },
+    {
+        "testCase": "Empty Username and password",
+        "username": "",
+        "password": "",
+        "shouldLogin": false
+    }
+    
+]
